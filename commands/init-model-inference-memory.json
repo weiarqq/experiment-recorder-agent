@@ -1,0 +1,6 @@
+{
+  "init-model-inference-memory": {
+    "description": "Initialize model inference experiment memory in the current project.",
+    "template": "Initialize model inference experiment memory for the current project. Create `.opencode/experiments/model-inference/`, `.opencode/experiments/model-inference/artifacts/`, `.opencode/experiments/model-inference/index.md`, and `.opencode/experiments/model-inference/experiments.jsonl` if they do not already exist. Use the standard index sections from the model-inference-experiment-recorder project. Do not overwrite existing experiment records. Report the created or existing paths."
+  }
+}
